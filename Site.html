@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Titre de la page</title>
+  <meta author="Votre Nom">
+</head>
+<body>
+<div class="haut-de-page" >
+  
+  <div class="logo">
+    <a href="https://www.lamadone.fr/" target="_blank">
+      <img src="Image_logo/logo_madone.jpg" alt="Logo du groupe scolaire La Madone">
+    </a>
+  </div>
+  <div class="menu-principal">
+    <ul id="menu-principal" class="naviguation-du-site">
+      <li>
+        <a class="item-navigateur-du-site" href="Site.html">LE LYCÉE</a>
+        <ul class="sub-menu"> 
+          <li id="menu-item-1" class="menu-item">
+            <a href="Presentation.html">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Presentation-img"src ="Image_logo/photo_lycee-e1529592841320.jpg" alt="Image du lycée">
+            </div>
+            <span class="menu-item-text">PRESENTAION</span>
+          </a>
+          </li>
+          <li id="menu-item-2" class="menu-item">
+            <a href="formation.html">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Formation-img" src ="Image_logo/lamadone.jpg" alt="Image de la formation">
+            </div>
+            <span class="menu-item-text">FORMATION</span>
+          </a>
+          </li>
+
+          <li id="menu-item-3" class="menu-item">
+            <a href="equipe-lycee.html">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Equipe-lycee-img" src ="Image_logo/equipe.jpg" alt="Image de l'équipe du lycée">
+            </div>
+            <span class="menu-item-text">ÉQUIPE DU LYCÉE</span>
+          </a>
+          </li>
+
+          <li id="menu-item-4" class="menu-item">
+            <a href="portes-ouvertes.html">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Portes-ouvertes-img" src ="Image_logo/portes-ouvertes.png" alt="Image des portes ouvertes">
+            </div>
+            <span class="menu-item-text">PORTES OUVERTES</span>
+          </a>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="item-navigateur-du-site" href="admission-service.html">ADMISSION ET SERVICES</a>
+        <ul class="sub-menu">
+          <li id="menu-item-5" class="menu-item">
+            <a href="admission-service.html#le-second-cycle">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Second-cycle-img" src ="Image_logo/second-cycle.jpg" alt="Image du second cycle">
+            </div>
+            <span class="menu-item-text">SECOND CYCLE</span>
+          </a>
+          </li>
+          
+          <li id="menu-item-6" class="menu-item">
+            <a href="admission-service.html#les-bts">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="BTS-img" src ="Image_logo/BTS.jpg" alt="Image des BTS">
+            </div>
+            <span class="menu-item-text">LES BTS</span>
+            </a>
+          </li>
+
+          <li id="menu-item-7" class="menu-item">
+            <a href="admission-service.html#le-CDI">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Services-img" src ="Image_logo/CDI.jpg" alt="Image non contractuelle du CDI">
+            </div>
+            <span class="menu-item-text">LE CDI</span>
+            </a>
+            </li>
+          <li id="menu-item-8" class="menu-item">
+            <a href="admission-service.html#les-repas">
+              <div class="image-wrapper">
+              <div class="background-color"></div>
+              <img class="Repas-img" src ="Image_logo/repas.jpeg" alt="Image non contractuelle des repas">
+            </div>
+            <span class="menu-item-text">LES REPAS</span>
+            </a>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="item-navigateur-du-site" href="https://www.lamadone.fr/actualites/lycee/">ACTUALITES</a>
+
+      </li>
+    </ul>
+  </div>
+</div>
+<div id="background-image-header" class="background-image-header" style="background-image: url('Image_logo/CDF.jpeg');">
+  <div class="overlay-home">
+    <h1 class="overlay-home-title">LEGT Prive Catholique CHARLES DE FOUCAULD</h1>
+    <div class="overlay-home-subtitle">
+      <div class="overlay-home-bar"></div>
+      <span class="overlay-home-subtitle-text">Depuis 1965</span>
+      <div class="overlay-home-bar-end"></div>
+    </div>
+  </div>
+</div>
+
+
+
+<script>
+  (function() {
+    const header = document.querySelector('.haut-de-page');
+    const scrollThreshold = 50;
+
+    function onScroll() {
+      const scrolled = window.scrollY > scrollThreshold;
+      header.classList.toggle('scrolled', scrolled);
+      document.body.classList.toggle('scrolled-header', scrolled);
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+</body>
+</html>
