@@ -234,7 +234,11 @@ body{
   justify-content: center;
   row-gap: 20px;
 }
-
+/* La partie css juste en dessous a ete genrer par claude avec 
+le prompt suivant :  
+fait en sorte que lorsqu'on scrolle une fois vers le bas haut-de-page soit
+en mode hover tant qu'on n'est pas tout en haut de la page
+et que lorsqu'on scrolle vers le bas haut-de-page devient plus petit*/
 .haut-de-page.scrolled ~ .sub-menu,
 .haut-de-page.scrolled + .menu-principal .sub-menu,
 .menu-principal:has(+ .haut-de-page.scrolled) .sub-menu {
