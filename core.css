@@ -1,0 +1,54 @@
+.introduction{
+    display: flex;
+    margin:15px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.introduction-image{
+    display: flex;
+    width: 75%;
+    height: auto;
+    padding-right: 5px;
+    margin-left: 25px;
+    flex-direction: column;
+}
+
+.introduction-image-image{
+    height: 100%;
+    width: 70%;
+    margin: 60px;
+    max-width: 100%;
+    position: relative;
+
+}
+
+.introduction-text{
+    width: 100%;
+    margin-left:4rem;
+
+}
+h2{
+    margin: 20px;
+    font-weight: lighter;
+    font-family: "Didot", "Bodoni MT", "Times New Roman",sans-serif;
+    color:#54738a;
+    font-size:4em;
+
+}
+
+p {
+    text-align: justify;
+    word-break: break-word;
+    padding-left: 80px;
+    width: 90%;
+    line-height: 25px;
+    margin-bottom: 20px;
+    color: #848484;
+    font-weight: lighter;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
