@@ -14,6 +14,7 @@
     padding-right: 5px;
     margin-left: 25px;
     flex-direction: column;
+    position: relative;
 }
 
 .introduction-image-image{
@@ -22,9 +23,16 @@
     margin: 60px;
     max-width: 100%;
     position: relative;
+    z-index: 0;
 
 }
-
+.jeux-dino{
+    z-index: 1;
+    position: absolute;
+    left:280px;
+    top: 120px;
+    opacity: 0;
+}
 .introduction-text{
     width: 100%;
     margin-left:4rem;
@@ -51,4 +59,69 @@ p {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 
     'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     
+}
+
+.resultat{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 95%;
+    height: 35vh;
+    min-height: 200px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+
+}
+
+.resultat-banner-text{
+    transform: scaleX(1.1);
+    position:absolute;
+    top:30%;
+    left: 37%;
+    color: #fff;
+    font-size: 30px;
+    font-family: 'Gelasio', Times, serif;
+    line-height: 50px;
+}
+
+.tableau-resultat{
+    display: flex;
+    justify-content: center;
+    width: 70%;
+    flex-direction: column;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.resultat-titre{
+    text-align: center;
+    width: 67%;
+    padding-top: 15px;
+    font-weight: bold;
+    padding-left: 20%;
+}
+table{
+    width: 100%;
+}
+.case-foncee{
+    background-color: #f2f2f6;
+    margin:15px;
+   padding: 20px;
+    text-align: center;
+    font-family: Helvetica,Arial,sans-serif;
+    color: #8b8b8b;
+}
+.case-clair{
+    margin:15px;
+    padding: 20px;
+    text-align: center;
+    font-family: Helvetica,Arial,sans-serif;
+    color: #8b8b8b;
+}
+.corp-tableau-resultat{
+    width: 100%;
 }
