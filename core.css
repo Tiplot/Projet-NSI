@@ -54,7 +54,7 @@
 h2{
     margin: 20px;
     font-weight: lighter;
-    font-family: "Didot", "Bodoni MT", "Times New Roman",sans-serif;
+    font-family: "LLGRegular",sans-serif;
     color:#54738a;
     font-size:4em;
 
@@ -66,11 +66,11 @@ p {
     padding-left: 80px;
     width: 90%;
     line-height: 25px;
+    font-size: 1em;
     margin-bottom: 20px;
     color: #848484;
-    font-weight: lighter;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
-    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'LLGSansLight';
+    line-height: 33px;
     
 }
 

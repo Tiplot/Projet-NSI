@@ -46,12 +46,12 @@ body{
 .overlay-home-title {
   margin-right: 20px;
   margin-left: 70px;
-  font-size: 50px;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: 3.5em;
+  line-height: 95px;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-  font-family: 'Gelasio', Times, serif;
+  font-family: 'LLGRegular', Times, serif;
   max-width: 80%;
+
 }
 
 .overlay-home-subtitle {
@@ -63,6 +63,7 @@ body{
   letter-spacing: 1px;
   text-transform: uppercase;
   font-family: 'Gelasio', Times, serif;
+  
 
 }
 
@@ -396,4 +397,26 @@ body.scrolled-header .sub-menu {
   .menu-principal {
     display: none;
   }
+}
+
+
+@font-face {
+  font-family: LLGRegular;
+  src: url("font/LLGType-Regular.woff2") format("woff2"), url("font/LLGType-Regular.woff2") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: LLGSansLight;
+  src: url("font/LLGTypeSans-Light.woff2") format("woff2"), url("font/LLGTypeSans-Light.woff2") format("woff");
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: LLGSansRegular;
+  src: url("font/LLGTypeSans-Regular.woff2") format("woff2"), url("font/LLGTypeSans-Regular.woff2") format("woff");
+  font-style: normal;
+  font-weight: normal;
 }
