@@ -93,6 +93,52 @@ body{
   animation-delay: 1s;
 }
 
+.scroll-bar{
+  position: absolute;
+  margin-left: 50%;
+  margin-right: 50%;
+  top:430px;
+  height: 110px;
+  font-size: 1em;
+  font-family: 'LLGSansRegular';
+  
+}
+.scroll-bar::after{
+  width: 1px;
+  content: "";
+  position: absolute;
+  margin-left: 50%;
+  margin-right: 50%;
+  inset: 0;
+  background: white;
+  top: 40px;
+  animation: bar-scale 2s infinite forwards;
+
+}
+
+
+@keyframes bar-scale {
+  0%{
+    transform-origin: bottom;
+    transform: scaleY(1);
+  }
+
+  45%{
+    transform-origin: bottom;
+    transform: scaleY(0);
+  }
+  
+  55%{
+    transform-origin: top;
+    transform: scaleY(0);
+  }
+
+  100%{
+    transform-origin: top;
+    transform: scaleY(1);
+  }
+  
+}
 @keyframes barGrow {
   from {
     transform: scaleX(0);
