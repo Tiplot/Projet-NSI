@@ -162,6 +162,12 @@ body{
     height: 70vh;
     min-height: 500px;
   }
+  .scroll-bar{
+    visibility: hidden;
+  }
+  .scroll-bar::after{
+    visibility: hidden;
+  }
 
   .overlay-home-bar {
     width: 30%;
