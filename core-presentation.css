@@ -143,6 +143,9 @@
 
 .titre-equipe-lycee{
   white-space: nowrap;
+  margin-left: 30%;
+  margin-right: 50%;
+    scroll-margin-top: 100px;
 }
 
 .equipe-lycee{
@@ -152,6 +155,7 @@
 }
 .text-equipe-lycee{
   width: 90%;
+  
 }
 .image-equipe-lycee{
   display: flex;
