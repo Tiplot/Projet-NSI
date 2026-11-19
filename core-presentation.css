@@ -41,6 +41,8 @@
   flex-direction: row;
   align-items: center;
   justify-content: center;
+  padding-bottom: 20px;
+  margin-bottom: 2em;
 }
 
 .presentation-text{
@@ -99,3 +101,70 @@
 }
 
 
+.titre-formation {
+  scroll-margin-top: 100px;
+}
+
+.titre-formation h2 {
+  margin-left: 30%;
+  margin-right: 50%;
+
+}
+
+.Formation{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding-top: 30px;
+  margin-top: 2em;
+}
+
+.text_formation{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 60%;
+  margin-right: 76px;
+}
+
+.image_formation{
+  display: flex;  
+  position: relative;
+
+  flex-direction: column;
+  width: 40%;
+  margin-right: 20px;
+  margin-top: 4em;
+  box-shadow: 10px 10px #54738a;
+  row-gap: 20px;
+}
+
+.titre-equipe-lycee{
+  white-space: nowrap;
+}
+
+.equipe-lycee{
+  display: flex;
+  flex-direction: row;
+
+}
+.text-equipe-lycee{
+  width: 90%;
+}
+.image-equipe-lycee{
+  display: flex;
+  width: 70%;
+  max-width: 100%;
+  margin: 40px;
+  
+}
+
+.image-equipe-lycee img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-height: 500px;
+  box-shadow: 10px 10px #54738a;
+}
