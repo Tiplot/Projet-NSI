@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap');
+
 .introduction{
     display: flex;
     margin:15px;
@@ -43,7 +45,7 @@
 h2{
     margin: 20px;
     font-weight: lighter;
-    font-family: "LLGRegular",sans-serif;
+    font-family: 'Playfair Display', sans-serif;
     color:#54738a;
     font-size:4em;
 
@@ -58,7 +60,7 @@ p {
     font-size: 1em;
     margin-bottom: 20px;
     color: #848484;
-    font-family: 'LLGSansLight';
+    font-family: 'Inter', sans-serif;
     line-height: 33px;
     
 }

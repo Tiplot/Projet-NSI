@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap');
+
 body{
   margin: 0;
 }
@@ -49,7 +51,7 @@ body{
   font-size: 3.5em;
   line-height: 95px;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-  font-family: 'LLGRegular', Times, serif;
+  font-family: 'Playfair Display', Times, serif;
   max-width: 80%;
 
 }
@@ -100,7 +102,7 @@ body{
   top:430px;
   height: 110px;
   font-size: 1em;
-  font-family: 'LLGSansRegular';
+  font-family: 'Inter', sans-serif;
   
 }
 .scroll-bar::after{
@@ -249,6 +251,8 @@ body{
   width: 100%;
 }
 
+
+
 .naviguation-du-site {
   list-style: none;
   display: flex;
@@ -313,6 +317,7 @@ body.scrolled-header .sub-menu {
   max-width: 400px;
   padding: 0;
 }
+
 
 
 
@@ -402,10 +407,147 @@ body.scrolled-header .sub-menu {
   display: block;
 }
 
+.menu-burger-nav{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  padding: 1rem;
+  z-index: 999;
+  margin: 0;
+  row-gap: 34px;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: max-height 0.4s ease, opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+#menu-burger{
+  display: none;
+}
+
+.item-menu-burger {
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  color: #54738a;
+  font-size: 22px;
+  }
+
+
+.menu-burger-nav > li {
+  position: relative;
+  list-style: none;
+}
+
+.sub-menu-burger{
+  position: absolute;
+  top: 100%;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 10px 0;
+  margin: 0;
+  list-style: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+  min-width: 200px;
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  transform: translateY(-10px);
+}
+
+.menu-burger-nav > li:hover .sub-menu-burger{
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.sub-menu-burger li {
+  width: 100%;
+}
+
+.sub-menu-burger a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  color: #54738a;
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+
+
 @media (max-width: 700px) {
   .menu-principal {
     display: none;
   }
+  .haut-de-page{
+    background-color: white;
+  }
+  .menu-icon{
+    display: block;
+    position: absolute;
+    justify-content: center;
+    left: 90%;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    top: 30%;
+    z-index: 1000;
+  }
+  #menu-burger:checked
+  .haut-de-page:hover{
+    background-color: white;
+  }
+
+  #menu-burger:checked ~ .menu-burger-nav{
+    max-height: 70vh;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    overflow-y: auto;
+  }
+
+  .menu-burger-nav > li {
+    position: static;
+  }
+
+  .sub-menu-burger {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    flex-direction: column;
+    background: #f8f8f8;
+    padding: 10px 0 10px 20px;
+    margin: 0;
+    box-shadow: none;
+    min-width: auto;
+    z-index: auto;
+    transition: none;
+  }
+
+  .menu-burger-nav > li:hover .sub-menu-burger {
+    display: flex;
+  }
+
+  .sub-menu-burger a {
+    padding: 8px 12px;
+    font-size: 16px;
+    color: #333;
+    opacity: 60%;
+  }
+
 
   .haut-de-page {
     justify-content: center;
@@ -452,23 +594,3 @@ body.scrolled-header .sub-menu {
 }
 
 
-@font-face {
-  font-family: LLGRegular;
-  src: url("font/LLGType-Regular.woff2") format("woff2"), url("font/LLGType-Regular.woff2") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
-
-@font-face {
-  font-family: LLGSansLight;
-  src: url("font/LLGTypeSans-Light.woff2") format("woff2"), url("font/LLGTypeSans-Light.woff2") format("woff");
-  font-style: normal;
-  font-weight: 300;
-}
-
-@font-face {
-  font-family: LLGSansRegular;
-  src: url("font/LLGTypeSans-Regular.woff2") format("woff2"), url("font/LLGTypeSans-Regular.woff2") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
