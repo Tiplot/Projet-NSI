@@ -1,6 +1,6 @@
 .Admissions {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     padding-top: 30px;
@@ -15,7 +15,12 @@
     align-items: center;
     justify-content: center;
     width: 60%;
-    margin-right: 76px;
+    margin-right: 0;
+}
+
+.Admissions .presentation-image {
+    width: 60%;
+    margin: 20px 0 0;
 }
 
 .titre-admissions {
@@ -29,13 +34,8 @@
 }
 
 @media (max-width: 768px) {
-    .Admissions {
-        flex-direction: column;
-    }
-
     .Admissions .presentation-text {
         width: 90%;
-        margin-right: 0;
     }
 
     .Admissions .presentation-image {
