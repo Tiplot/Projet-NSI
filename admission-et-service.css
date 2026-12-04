@@ -33,6 +33,38 @@
     white-space: nowrap;
 }
 
+.BTS {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: #e8e8e8;
+    width: 100%;
+    column-gap: 40px;
+    row-gap: 30px;
+    padding: 30px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.BTS-presentation {
+    flex: 1 1 300px;
+    max-width: 32%;
+    min-width: 280px;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.BTS-presentation p {
+    margin-left: 10px;
+    padding-left: 10px;
+}
+.BTS-presentation img {
+    width: 95%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
 @media (max-width: 768px) {
     .Admissions .presentation-text {
         width: 90%;
