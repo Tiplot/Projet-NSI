@@ -52,16 +52,17 @@ h2{
 }
 
 p {
-    text-align: justify;
+    text-align: left;
     word-break: break-word;
     padding-left: 80px;
     width: 90%;
     line-height: 25px;
     font-size: 1em;
     margin-bottom: 20px;
-    color: #848484;
+    color: #666666;
     font-family: 'Inter', sans-serif;
     line-height: 33px;
+    max-width: 70ch;
     
 }
 
@@ -112,7 +113,7 @@ table{
     width: 100%;
 }
 .case-foncee{
-    background-color: #f2f2f6;
+    background-color: #ebebed;
     margin:15px;
    padding: 20px;
     text-align: center;

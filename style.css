@@ -430,6 +430,9 @@ body.scrolled-header .sub-menu {
 #menu-burger{
   display: none;
 }
+.menu-icon {
+  display: none;
+}
 
 .item-menu-burger {
   text-decoration: none;
