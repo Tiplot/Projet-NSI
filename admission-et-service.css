@@ -2,8 +2,11 @@ h3{
     font-size: 1.5em;
     font-weight: lighter;
     font-family: 'Playfair Display', Times, serif;
-    color: #544c3ba7;
+    color: #54738a;
     
+}
+.titre-admissions{
+    scroll-margin-top: 100px;
 }
 .Admissions {
     display: flex;
@@ -33,7 +36,23 @@ h3{
     flex: 1 1 400px;
     max-width: 500px;
 }
+.presentation-text > p{
+    margin-left: 60px;
+}
 
+.presentation-text ol li,p {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    text-align: left;
+}
+.presentation-text ol li::marker {
+    color: #8a7d54;
+    font-weight: bold;
+    font-size: 1.5em;
+    list-style-position: inside;
+    padding-right: 10px;
+
+}
 .admission-second-cycle-image {
     flex: 300px;
     max-width: 500px;
