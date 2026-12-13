@@ -190,53 +190,23 @@ p {
 
 
 
-/* INTRODUCTION */
+/* CDI ET RESTAURATION */
 
 
 
-.service-intro {
+.Admissions .content-row {
 
-    max-width: 850px;
+    display: flex;
 
-    margin: 0 auto 35px;
+    flex-direction: row;
 
-    text-align: center;
+    flex-wrap: wrap;
 
-}
+    justify-content: center;
 
+    align-items: flex-start;
 
-
-.service-intro h3 {
-
-    font-size: 1.6em;
-
-    margin-bottom: 15px;
-
-}
-
-
-
-.service-intro p {
-
-    line-height: 1.8;
-
-    font-size: 1.05em;
-
-}
-
-
-
-/* GRILLE DES INFORMATIONS */
-
-
-
-.service-grid {
-
-    display: grid;
-
-    grid-template-columns: repeat(2, 1fr);
-
-    gap: 25px;
+    gap: 40px;
 
     width: 100%;
 
@@ -244,219 +214,99 @@ p {
 
 
 
-/* CARTES */
-
-
-
-.service-card {
-
-    background-color: #f5f2eb;
-
-    padding: 25px;
-
-    border-radius: 12px;
-
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-
-    text-align: left;
-
-    transition: transform 0.25s ease,
-
-        box-shadow 0.25s ease;
-
-}
-
-
-
-.service-card:hover {
-
-    transform: translateY(-4px);
-
-    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.12);
-
-}
-
-
-
-.service-card h3 {
-
-    color: #8a7d54;
-
-    font-size: 1.2em;
-
-    margin-bottom: 15px;
-
-}
-
-
-
-.service-card p {
-
-    line-height: 1.7;
-
-    margin-bottom: 12px;
-
-}
-
-
-
-.service-card ul {
-
-    padding-left: 22px;
-
-}
-
-
-
-.service-card li {
-
-    margin-bottom: 10px;
-
-    line-height: 1.5;
-
-}
-
-
-
-/* HORAIRES DU SELF */
-
-
-
-.horaires-repas {
-
-    list-style: none;
-
-    padding: 0;
-
-}
-
-
-
-.horaires-repas li {
+.Admissions .presentation-text {
 
     display: flex;
 
-    justify-content: space-between;
+    flex-direction: column;
 
-    align-items: center;
+    align-items: flex-start;
 
-    gap: 15px;
+    justify-content: center;
 
-    padding: 14px 5px;
+    flex: 1 1 400px;
 
-    border-bottom: 1px solid #ddd5c5;
-
-}
-
-
-
-.horaires-repas li:last-child {
-
-    border-bottom: none;
+    max-width: 500px;
 
 }
 
 
 
-.horaires-repas span {
+.Admissions .presentation-text h3 {
 
-    color: #8a7d54;
+    color: #54738a;
 
-    font-weight: bold;
-
-    white-space: nowrap;
+    margin-left: 20px;
 
 }
 
 
 
-/* CONTACT CDI */
+.Admissions .presentation-text p {
 
+    line-height: 1.8;
 
-
-.service-contact {
-
-    margin: 30px auto 10px;
-
-    padding: 20px;
-
-    max-width: 600px;
-
-    background-color: #f5f2eb;
-
-    border-left: 4px solid #8a7d54;
-
-    border-radius: 8px;
-
-    text-align: center;
+    margin-left: 20px;
 
 }
 
 
 
-.service-contact h3 {
+.Admissions .presentation-image {
 
-    color: #8a7d54;
+    width: 24%;
 
-    margin-bottom: 10px;
+    min-width: 300px;
+
+    height: 50vh;
+
+    min-height: 400px;
+
+    margin-top: 4em;
+
+    box-shadow: 10px 10px #54738a;
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
 
 }
-
-
-
-.service-contact p {
-
-    line-height: 1.6;
-
-}
-
-
-
-/* ADAPTATION AUX MOBILES */
 
 
 
 @media (max-width: 768px) {
 
+    .Admissions .content-row {
 
+        flex-direction: column;
 
-    .Admissions .service-content {
-
-        width: 92%;
-
-    }
-
-
-
-    .service-grid {
-
-        grid-template-columns: 1fr;
-
-        gap: 18px;
+        align-items: center;
 
     }
 
 
 
-    .service-intro h3 {
+    .Admissions .presentation-text {
 
-        font-size: 1.35em;
+        width: 90%;
 
-    }
-
-
-
-    .service-card {
-
-        padding: 20px;
+        max-width: 100%;
 
     }
 
 
 
-    .horaires-repas li {
+    .Admissions .presentation-image {
 
-        gap: 8px;
+        width: 90%;
+
+        min-width: 0;
+
+        min-height: 300px;
+
+        margin: 20px 0;
 
     }
 
